@@ -260,7 +260,7 @@ namespace TextBook
         private void goToToolStripMenuItem_Click(object sender, EventArgs e)
         {
             string input = ShowInputDialog("Номер строки:", "Перейти к строке", "1");
-            if (input == null) return; // Нажата Отмена
+            if (input == null) return;
             if (!int.TryParse(input, out int lineNumber) || lineNumber <= 0)
             {
                 MessageBox.Show("Введите корректный номер строки (целое число больше 0).",
