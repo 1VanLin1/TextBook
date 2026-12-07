@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{CD8B42BF-4D90-415D-9DDF-2E349F425DA5}</ProjectGuid>
+    <ProjectGuid>{B33DD64A-BC01-47BE-AF24-BE42C51835D9}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>TextBook</RootNamespace>
     <AssemblyName>TextBook</AssemblyName>
